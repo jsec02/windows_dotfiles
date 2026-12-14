@@ -10,13 +10,13 @@ Personal dotfiles and configuration management for my windows machines
 -------------------------------------------------------------------------------
 Language                     files          blank        comment           code
 -------------------------------------------------------------------------------
-JSON                             3              0              0            801
+JSON                             3              0              0            987
 Lua                              7             62             81            254
 Markdown                         1              8              4             52
-PowerShell                       2             19             30             38
+PowerShell                       2             20             30             38
 TOML                             2             66            288             23
 -------------------------------------------------------------------------------
-SUM:                            15            155            403           1168
+SUM:                            15            156            403           1354
 -------------------------------------------------------------------------------
 ```
 <!-- CODE_STATISTICS_END -->
@@ -50,8 +50,6 @@ windows_dotfiles
 │   ├── Microsoft.PowerShell_profile.local.ps1
 │   └── Microsoft.PowerShell_profile.ps1
 ├── README.md
-├── ssh
-│   └── config
 ├── windows-terminal
 │   └── settings.json
 └── zellij
@@ -59,6 +57,6 @@ windows_dotfiles
     └── themes
         └── astrodark.kdl
 
-15 directories, 17 files
+14 directories, 16 files
 ```
 <!-- PROJECT_STRUCTURE_END -->
