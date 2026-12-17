@@ -10,13 +10,13 @@ Personal dotfiles and configuration management for my windows machines
 -------------------------------------------------------------------------------
 Language                     files          blank        comment           code
 -------------------------------------------------------------------------------
-JSON                             3              0              0            987
 Lua                              7             62             81            254
+JSON                             2              0              0            174
 Markdown                         1              8              4             50
 PowerShell                       2             20             30             38
 TOML                             2             66            288             23
 -------------------------------------------------------------------------------
-SUM:                            15            156            403           1352
+SUM:                            14            156            403            539
 -------------------------------------------------------------------------------
 ```
 <!-- CODE_STATISTICS_END -->
@@ -29,8 +29,6 @@ SUM:                            15            156            403           1352
 windows_dotfiles
 ├── atuin
 │   └── config.toml
-├── command-palette
-│   └── settings.json
 ├── nvim
 │   ├── init.lua
 │   ├── lazy-lock.json
@@ -57,6 +55,6 @@ windows_dotfiles
     └── themes
         └── astrodark.kdl
 
-14 directories, 16 files
+13 directories, 15 files
 ```
 <!-- PROJECT_STRUCTURE_END -->
