@@ -67,7 +67,7 @@
             "antialiasingMode": "cleartype",
             "bellStyle": "none",
             "colorScheme": "AstroDark",
-            "cursorShape": "bar",
+            "cursorShape": "filledBox",
             "experimental.retroTerminalEffect": false,
             "font":
             {
