@@ -11,12 +11,12 @@ Personal dotfiles and configuration management for my windows machines
 Language                     files          blank        comment           code
 -------------------------------------------------------------------------------
 Lua                              7             62             81            254
-JSON                             2              0              0            174
-Markdown                         1              8              4             50
+JSON                             2              0              0            173
+Markdown                         1              8              4             48
 PowerShell                       2             20             30             38
 TOML                             2             66            288             23
 -------------------------------------------------------------------------------
-SUM:                            14            156            403            539
+SUM:                            14            156            403            536
 -------------------------------------------------------------------------------
 ```
 <!-- CODE_STATISTICS_END -->
